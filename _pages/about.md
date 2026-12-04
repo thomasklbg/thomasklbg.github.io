@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 <main class="sheet serif"><div class="column">
-<header id="profile"><img src="{{ '/images/Picture.jpg' | relative_url }}" width="84" height="106" class="portrait" alt="Thomas Kleine Buening"><h1>Thomas Kleine Buening</h1><p class="location">Zurich, Switzerland</p>
+<header id="profile"><img src="{{ '/images/Picture.jpg' | relative_url }}" width="84" height="106" class="portrait" alt="Thomas Kleine Buening"><h1>Thomas Kleine Buening</h1>
 <div class="contact"><a href="mailto:thomas@noeri.ai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Email</a><a href="https://scholar.google.com/citations?user=1VT2sBgAAAAJ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v6c4 3 8 3 12 0v-6M22 9v7"/></svg>Scholar</a><a href="https://x.com/thomasklbg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg>X / Twitter</a></div></header>
 <div class="bio"><p>I’m on the founding team at <a href="https://x.com/noeri_ai">Noeri</a>. We’re working towards a future where no single monolithic model or system has to serve everyone’s needs, where AIs come in all sizes and strengths, and where you can create and own your intelligence that keeps learning and improving.</p>
 
