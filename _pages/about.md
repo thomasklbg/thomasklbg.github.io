@@ -26,7 +26,7 @@ redirect_from:
 <div class="publication-footer">
 <p class="publication-venue">Preprint</p>
 <div class="publication-links" aria-label="Publication resources">
-<a href="https://arxiv.org/abs/2610.15542" target="_blank" rel="noopener">Paper</a>
+<a href="https://arxiv.org/pdf/2610.15542" target="_blank" rel="noopener">Paper</a>
 </div>
 </div>
 </li>
@@ -36,7 +36,7 @@ redirect_from:
 <div class="publication-footer">
 <p class="publication-venue">Preprint</p>
 <div class="publication-links" aria-label="Publication resources">
-<a href="https://arxiv.org/abs/2609.21561" target="_blank" rel="noopener">Paper</a>
+<a href="https://arxiv.org/pdf/2609.21561" target="_blank" rel="noopener">Paper</a>
 <a href="https://self-distillation.github.io/repulsive_attractive.html" target="_blank" rel="noopener">Blog</a>
 </div>
 </div>
@@ -47,7 +47,7 @@ redirect_from:
 <div class="publication-footer">
 <p class="publication-venue">NeurIPS 2026</p>
 <div class="publication-links" aria-label="Publication resources">
-<a href="https://arxiv.org/abs/2607.15277" target="_blank" rel="noopener">Paper</a>
+<a href="https://arxiv.org/pdf/2607.15277" target="_blank" rel="noopener">Paper</a>
 <a href="https://patrikwolf.github.io/projects/self-consistency/" target="_blank" rel="noopener">Project</a>
 <a href="https://github.com/patrikwolf/statistical_self_consistency" target="_blank" rel="noopener">Code</a>
 </div>
@@ -59,7 +59,7 @@ redirect_from:
 <div class="publication-footer">
 <p class="publication-venue">COLM 2026</p>
 <div class="publication-links" aria-label="Publication resources">
-<a href="https://arxiv.org/abs/2603.12273" target="_blank" rel="noopener">Paper</a>
+<a href="https://arxiv.org/pdf/2603.12273" target="_blank" rel="noopener">Paper</a>
 <a href="https://self-distillation.github.io/user_interactions.html" target="_blank" rel="noopener">Project</a>
 <a href="https://github.com/lasgroup/user_interactions" target="_blank" rel="noopener">Code</a>
 </div>
@@ -72,7 +72,7 @@ redirect_from:
 <div class="publication-footer">
 <p class="publication-venue">ICML 2026</p>
 <div class="publication-links" aria-label="Publication resources">
-<a href="https://www.arxiv.org/abs/2602.15206" target="_blank" rel="noopener">Paper</a>
+<a href="https://arxiv.org/pdf/2602.15206" target="_blank" rel="noopener">Paper</a>
 </div>
 </div>
 </li>
@@ -82,7 +82,7 @@ redirect_from:
 <div class="publication-footer">
 <p class="publication-venue">ICML 2026</p>
 <div class="publication-links" aria-label="Publication resources">
-<a href="https://arxiv.org/abs/2601.20802" target="_blank" rel="noopener">Paper</a>
+<a href="https://arxiv.org/pdf/2601.20802" target="_blank" rel="noopener">Paper</a>
 <a href="https://self-distillation.github.io/SDPO.html" target="_blank" rel="noopener">Project</a>
 <a href="https://github.com/lasgroup/SDPO" target="_blank" rel="noopener">Code</a>
 </div>
@@ -110,7 +110,7 @@ redirect_from:
 <div class="publication-footer">
 <p class="publication-venue">ICLR 2026</p>
 <div class="publication-links" aria-label="Publication resources">
-<a href="https://arxiv.org/abs/2502.07656" target="_blank" rel="noopener">Paper</a>
+<a href="https://arxiv.org/pdf/2502.07656" target="_blank" rel="noopener">Paper</a>
 </div>
 </div>
 </li>
@@ -120,7 +120,7 @@ redirect_from:
 <div class="publication-footer">
 <p class="publication-venue">NeurIPS 2025</p>
 <div class="publication-links" aria-label="Publication resources">
-<a href="https://arxiv.org/abs/2503.09561" target="_blank" rel="noopener">Paper</a>
+<a href="https://arxiv.org/pdf/2503.09561" target="_blank" rel="noopener">Paper</a>
 </div>
 </div>
 </li>
@@ -140,7 +140,7 @@ redirect_from:
 <div class="publication-footer">
 <p class="publication-venue">AAMAS 2025</p>
 <div class="publication-links" aria-label="Publication resources">
-<a href="https://arxiv.org/abs/2502.02377" target="_blank" rel="noopener">Paper</a>
+<a href="https://arxiv.org/pdf/2502.02377" target="_blank" rel="noopener">Paper</a>
 </div>
 </div>
 </li>
@@ -165,7 +165,7 @@ redirect_from:
 <div class="publication-footer">
 <p class="publication-venue">ICML 2024</p>
 <div class="publication-links" aria-label="Publication resources">
-<a href="https://arxiv.org/abs/2210.14972v3" target="_blank" rel="noopener">Paper</a>
+<a href="https://arxiv.org/pdf/2210.14972v3" target="_blank" rel="noopener">Paper</a>
 </div>
 <span class="publication-distinction">Oral Presentation</span>
 </div>
@@ -176,7 +176,7 @@ redirect_from:
 <div class="publication-footer">
 <p class="publication-venue">ICLR 2024</p>
 <div class="publication-links" aria-label="Publication resources">
-<a href="https://arxiv.org/abs/2311.15647.pdf" target="_blank" rel="noopener">Paper</a>
+<a href="https://arxiv.org/pdf/2311.15647" target="_blank" rel="noopener">Paper</a>
 </div>
 <span class="publication-distinction">Spotlight Presentation</span>
 </div>
@@ -192,7 +192,7 @@ redirect_from:
 <div class="publication-footer">
 <p class="publication-venue">AISTATS 2023</p>
 <div class="publication-links" aria-label="Publication resources">
-<a href="https://arxiv.org/abs/2302.10831.pdf" target="_blank" rel="noopener">Paper</a>
+<a href="https://arxiv.org/pdf/2302.10831" target="_blank" rel="noopener">Paper</a>
 </div>
 </div>
 </li>
@@ -202,7 +202,7 @@ redirect_from:
 <div class="publication-footer">
 <p class="publication-venue">AISTATS 2023</p>
 <div class="publication-links" aria-label="Publication resources">
-<a href="https://arxiv.org/abs/2210.14322.pdf" target="_blank" rel="noopener">Paper</a>
+<a href="https://arxiv.org/pdf/2210.14322" target="_blank" rel="noopener">Paper</a>
 </div>
 </div>
 </li>
@@ -228,7 +228,7 @@ redirect_from:
 <div class="publication-footer">
 <p class="publication-venue">EEAMO 2022</p>
 <div class="publication-links" aria-label="Publication resources">
-<a href="https://arxiv.org/abs/2102.11932.pdf" target="_blank" rel="noopener">Paper</a>
+<a href="https://arxiv.org/pdf/2102.11932" target="_blank" rel="noopener">Paper</a>
 </div>
 <span class="publication-distinction award">Best Student Paper Award</span>
 </div>
