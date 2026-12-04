@@ -14,7 +14,7 @@ body { margin:0; background:#f6f3e9; }
 #homepage .contact a { display:inline-flex; align-items:center; gap:6px; }
 #homepage .contact svg { width:14px; height:14px; }
 #homepage header { min-height:112px; margin-bottom:24px; }
-#homepage .portrait { float:right; width:84px; height:106px; object-fit:cover; margin:0 0 16px 24px; }
+#homepage .portrait { float:right; width:84px; height:96px; object-fit:cover; object-position:center; margin:0 0 16px 24px; }
 #homepage .bio { clear:both; }
 #homepage .hiring-highlight { color:var(--award); font-weight:400; }
 #homepage .bio p:last-child { margin-bottom:0; }
