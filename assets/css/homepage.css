@@ -4,7 +4,7 @@ body { margin:0; background:#f6f3e9; }
 #homepage .sheet { --paper:#f6f3e9; --ink:#292820; --link:#37453c; --award:#963b20; --font:Arial,Helvetica,sans-serif; background:var(--paper); color:var(--ink); color-scheme:light; padding:44px 42px; font:16px/1.6 var(--font); }
 #homepage .sheet.serif { --font:Georgia,'Times New Roman',serif; font-size:16px; }
 #homepage .sheet * { box-sizing:border-box; }
-#homepage .column { max-width:660px; margin:0 auto; }
+#homepage .column { max-width:760px; margin:0 auto; }
 #homepage h1 { font:400 28px/1.25 Arial,Helvetica,sans-serif; letter-spacing:-.4px; margin:0 0 8px; color:var(--ink); }
 #homepage p { font:inherit; margin:0 0 20px; }
 #homepage a { color:var(--link); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; overflow-wrap:anywhere; }
@@ -38,5 +38,5 @@ body { margin:0; background:#f6f3e9; }
 #homepage .contact { gap:10px 16px; }
 }
 
-#homepage .sheet { box-sizing:border-box; max-width:744px; margin:0 auto; }
+#homepage .sheet { box-sizing:border-box; max-width:844px; margin:0 auto; }
 #homepage a:focus-visible { outline:2px solid #963b20; outline-offset:4px; }
