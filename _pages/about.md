@@ -24,6 +24,7 @@ redirect_from:
 <h3 class="publication-title">Apertus 1.5: From Open Text Models to Open Multimodal Reasoners</h3>
 <p class="publication-authors">Team Apertus</p>
 <div class="publication-footer">
+<p class="publication-venue">Preprint</p>
 <div class="publication-links" aria-label="Publication resources">
 <a href="https://arxiv.org/abs/2610.15542" target="_blank" rel="noopener">Paper</a>
 </div>
@@ -33,6 +34,7 @@ redirect_from:
 <h3 class="publication-title">On Repulsive and Attractive Teachers: Separating Correctness from Behavior in Self-Distillation</h3>
 <p class="publication-authors">Anton Baumann, Akmal Ashirmatov, Leo Schmidt-Traub, Frederike Lübeck, Jonas Hübotter, <strong>Thomas Kleine Buening</strong>, Andreas Krause</p>
 <div class="publication-footer">
+<p class="publication-venue">Preprint</p>
 <div class="publication-links" aria-label="Publication resources">
 <a href="https://arxiv.org/abs/2609.21561" target="_blank" rel="noopener">Paper</a>
 <a href="https://self-distillation.github.io/repulsive_attractive.html" target="_blank" rel="noopener">Blog</a>
