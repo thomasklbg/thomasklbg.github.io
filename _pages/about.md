@@ -14,7 +14,7 @@ redirect_from:
 <div class="bio"><p>I’m on the founding team at <a href="https://x.com/noeri_ai">Noeri</a>. We’re working towards a future where no single monolithic model or system has to serve everyone’s needs, where AIs come in all sizes and strengths, and where you can create and own your intelligence that keeps learning and improving.</p>
 
   <p>Previously, I was a Postdoctoral Fellow at ETH Zurich and the ETH AI Center, mentored by Andreas Krause and Giorgia Ramponi. Before that, I worked with Marta Kwiatkowska and Lukasz Szpruch at the University of Oxford and the Alan Turing Institute. I completed my PhD at the University of Oslo in 2024, supervised by Christos Dimitrakakis.</p>
-<p><span class="hiring-highlight">We’re hiring exceptional people in Zurich and Palo Alto. Interested? Reach out.</span></p>
+<p><span class="hiring-highlight">We’re looking for exceptional people to join us in Zurich and Palo Alto. Reach out if you're interested.</span></p>
 </div>
 <section class="publications" id="publications" aria-label="Publications"><h2 class="section-title">Publications</h2>
 <section class="publication-year" aria-labelledby="year-2026">
